@@ -1,0 +1,11 @@
+﻿~$*
+*.tmp
+*.db-journal
+*.db-wal
+*.db-shm
+Thumbs.db
+desktop.ini
+data/
+*.db
+*.xlsx
+*.pbix

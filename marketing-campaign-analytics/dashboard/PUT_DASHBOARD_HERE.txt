@@ -1,0 +1,2 @@
+# Power BI .pbix file and dashboard.png screenshot go here (Phase 4).
+# validation.xlsx (Phase 3 Excel cross-check) can live here too.
