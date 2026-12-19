@@ -51,4 +51,4 @@ _Replace each placeholder with your real number once you've run the queries. One
 | Present | Power BI | One-page dashboard: KPI card, segment bar, responder comparison, channel mix, slicer |
 | Publish | Power BI Service | Published to web for a live link |
 
-> **Note:** "Publish to web (public)" means anyone with the link can view it. Fine for this public Kaggle demo dataset — never use that mode for real or confidential company data.
+
